@@ -1,0 +1,39 @@
+version: 2
+
+sources:
+  - name: dagster
+    description: Tables managed by Dagster Python assets
+    tables:
+      - name: cleaned_events
+        description: Cleaned and deduplicated event data from Dagster ingestion
+        columns:
+          - name: event_id
+            tests:
+              - not_null
+              - unique
+          - name: customer_id
+            tests:
+              - not_null
+          - name: event_type
+            tests:
+              - not_null
+
+models:
+  - name: stg_events
+    description: Staged events from Dagster-managed cleaned_events table
+    columns:
+      - name: event_id
+        tests:
+          - not_null
+          - unique
+      - name: customer_id
+        tests:
+          - not_null
+
+  - name: stg_customers
+    description: Staged customers from raw_customers seed
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique

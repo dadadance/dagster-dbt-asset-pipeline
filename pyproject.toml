@@ -1,0 +1,33 @@
+[project]
+name = "dagster-dbt-asset-pipeline"
+version = "0.1.0"
+description = "A production-quality demo of Dagster + dbt integrated asset pipeline with DuckDB"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Levan Alibegashvili" }]
+requires-python = ">=3.11"
+dependencies = [
+    "dagster>=1.9",
+    "dagster-webserver>=1.9",
+    "dagster-dbt>=0.25",
+    "dagster-duckdb>=0.25",
+    "dagster-duckdb-pandas>=0.25",
+    "dbt-duckdb>=1.9",
+    "pandas>=2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.dagster]
+module_name = "dagster_project"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

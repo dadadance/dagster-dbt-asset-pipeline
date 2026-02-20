@@ -1,0 +1,21 @@
+customer_id,name,email,region,signup_date
+1,Alice Johnson,alice@example.com,US-East,2025-03-15
+2,Bob Smith,bob@example.com,US-West,2025-04-22
+3,Carol Williams,carol@example.com,EU-West,2025-05-10
+4,David Brown,david@example.com,US-East,2025-06-01
+5,Eva Martinez,eva@example.com,EU-West,2025-06-15
+6,Frank Wilson,frank@example.com,APAC,2025-07-03
+7,Grace Lee,grace@example.com,US-West,2025-07-20
+8,Henry Taylor,henry@example.com,EU-East,2025-08-08
+9,Iris Anderson,iris@example.com,US-East,2025-08-25
+10,Jack Thomas,jack@example.com,APAC,2025-09-12
+11,Karen White,karen@example.com,US-West,2025-09-28
+12,Leo Harris,leo@example.com,EU-West,2025-10-05
+13,Maria Clark,maria@example.com,US-East,2025-10-18
+14,Nathan Lewis,nathan@example.com,EU-East,2025-11-02
+15,Olivia Walker,olivia@example.com,APAC,2025-11-15
+16,Paul Hall,paul@example.com,US-West,2025-11-28
+17,Quinn Allen,quinn@example.com,EU-West,2025-12-10
+18,Rachel Young,rachel@example.com,US-East,2025-12-22
+19,Sam King,sam@example.com,APAC,2026-01-05
+20,Tina Wright,tina@example.com,EU-East,2026-01-12
